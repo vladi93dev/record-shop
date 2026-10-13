@@ -26,16 +26,6 @@ const tracks: Track[] = [
     artist: "Rooms in Rain",
     src: "/audio/track_3.mp3",
   },
-  {
-    title: "Ghost Note 2",
-    artist: "Rooms in Rain 2",
-    src: "/audio/track_4.mp3",
-  },
-  {
-    title: "Velvet Static 2",
-    artist: "After the Streetlights 2",
-    src: "/audio/track_5.mp3",
-  },
 ];
 
 export default function Hero() {
