@@ -913,7 +913,7 @@ html:has(.record-modal[open]) {
   .hero {
     grid-template-columns: 1fr;
   padding: 32px 24px 64px;
-  gap: 28px;
+  gap: 16px;
 
   display: flex;
   flex-direction: column;
