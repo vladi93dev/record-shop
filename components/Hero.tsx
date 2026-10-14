@@ -12,19 +12,19 @@ type Track = {
 
 const tracks: Track[] = [
   {
-    title: "Night Windows",
-    artist: "Static Bloom",
-    src: "/audio/track_1.mp3",
+    title: "Dream Pop Lofi",
+    artist: "Dragon Studio",
+    src: "/audio/dragon-studio_dream-pop-lofi.mp3",
   },
   {
-    title: "Velvet Static",
-    artist: "After the Streetlights",
-    src: "/audio/track_2.mp3",
+    title: "Bioluminescent Horizon",
+    artist: "Turning Pages",
+    src: "/audio/turning_pages-bioluminescent-horizon.mp3",
   },
   {
-    title: "Ghost Note",
-    artist: "Rooms in Rain",
-    src: "/audio/track_3.mp3",
+    title: "Herbstlied in Zartbitter",
+    artist: "olleaugust",
+    src: "/audio/olleaugust_herbstlied-in-zartbitter.mp3",
   },
 ];
 
@@ -41,6 +41,8 @@ export default function Hero() {
   async function handlePlayPause() {
     const audio = audioRef.current;
     if (!audio) return;
+
+    audio.volume = 0.7;
 
     setPlaybackError(null);
 

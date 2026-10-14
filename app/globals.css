@@ -67,10 +67,13 @@ header nav a {
     transform 0.2s ease;
 }
 
-header nav a:hover {
+/* header nav a:hover {
   color: #b9856d;
   transform: translateY(-2px);
-}
+} */
+
+
+
 .brand {
   color: rgba(23, 23, 23, 0.8);
   text-decoration: none;
@@ -358,14 +361,6 @@ header nav a:hover {
 
   overflow: hidden;
   white-space: nowrap;
-
-  
-
-   transition:
-    gap 320ms ease,
-    padding 320ms ease,
-    background 180ms ease,
-    transform 180ms ease;
 }
 
 .music-player:hover {
@@ -1133,7 +1128,7 @@ html:has(.record-modal[open]) {
 
   .music-player.has-track:hover .player-track-inner,
   .music-player.has-track:has(.player-control:focus-visible) .player-track-inner {
-    animation: track-scroll 12s linear infinite;
+    animation: track-scroll 8s linear infinite;
   }
 }
 
@@ -1154,3 +1149,9 @@ html:has(.record-modal[open]) {
   }
 }
 
+@media (hover: hover) and (pointer: fine) {
+  header nav a:hover {
+    color: #b9856d;
+    transform: translateY(-2px);
+  }
+}

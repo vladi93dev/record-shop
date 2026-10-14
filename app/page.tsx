@@ -90,7 +90,7 @@ export default function Home() {
                     image: "/images/7.png",
                     description:
                       "Flickering synths and loose rhythms drifting through the noise of an empty station.",
-                    genre: "Electronic / Downtempo",
+                    genre: "Downtempo",
                     format: "LP · 12″",
                     condition: "Used · Very Good",
                   })
@@ -125,7 +125,7 @@ export default function Home() {
                     image: "/images/4.png",
                     description:
                       "Slow-building guitars and spacious textures tracing a cold, distant landscape.",
-                    genre: "Post-rock / Experimental",
+                    genre: "Post-Rock / Electronic",
                     format: "LP · 12″",
                     condition: "New",
                   })
