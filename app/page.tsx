@@ -216,16 +216,6 @@ export default function Home() {
                 <a href="mailto:hello@needleandstatic.com">
                   hello@needleandstatic.com
                 </a>
-
-                <br />
-
-                <a
-                  href="https://instagram.com/needleandstatic_placeholder"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Instagram
-                </a>
               </p>
             </div>
           </div>
@@ -239,6 +229,14 @@ export default function Home() {
                 rel="noopener noreferrer"
               >
                 Vladi Semyonov
+              </a>
+              {" · "}
+              <a
+                href="https://instagram.com/vladi_semyonov"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
               </a>
             </p>
             <p>© 2026 · All rights reserved</p>
