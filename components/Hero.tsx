@@ -11,20 +11,25 @@ type Track = {
 };
 
 const tracks: Track[] = [
+  // {
+  //   title: "Dream Pop Lofi",
+  //   artist: "Dragon Studio",
+  //   src: "/audio/dragon-studio_dream-pop-lofi.mp3",
+  // },
+  // {
+  //   title: "Bioluminescent Horizon",
+  //   artist: "Turning Pages",
+  //   src: "/audio/turning_pages-bioluminescent-horizon.mp3",
+  // },
+  // {
+  //   title: "Herbstlied in Zartbitter",
+  //   artist: "olleaugust",
+  //   src: "/audio/olleaugust_herbstlied-in-zartbitter.mp3",
+  // },
   {
-    title: "Dream Pop Lofi",
-    artist: "Dragon Studio",
-    src: "/audio/dragon-studio_dream-pop-lofi.mp3",
-  },
-  {
-    title: "Bioluminescent Horizon",
-    artist: "Turning Pages",
-    src: "/audio/turning_pages-bioluminescent-horizon.mp3",
-  },
-  {
-    title: "Herbstlied in Zartbitter",
-    artist: "olleaugust",
-    src: "/audio/olleaugust_herbstlied-in-zartbitter.mp3",
+    title: "Split memmories",
+    artist: "IdoBerg",
+    src: "/audio/idoberg-split-memmories.mp3",
   },
 ];
 
